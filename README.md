@@ -15,9 +15,6 @@
 ### 🛠 Tools & IDE
 <img src="https://img.shields.io/badge/VSCode-0078D7?style=for-the-badge&logo=visual-studio-code&logoColor=white"/> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 
-### 🚀 Featured Projects
-- [YumiMusic](https://yumi-music.space) – 🎵 Yumi Music 
-- [YumiForDevelopers](https://yumi-music.space/yumi-extension) – 🎧 Yumi for developers
 
 ### 📫 Contact Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nesvitailo-kyrylo-400222390?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
